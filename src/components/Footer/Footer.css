@@ -1,0 +1,211 @@
+/* footer */
+
+.footer{
+    background: var(--black-text);
+    color: var(--white-text);
+}
+
+/* footer top */
+
+.footer-top{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 80px;
+    padding: 100px 40px;
+}
+
+/* .box-1{
+    grid-column: 1 / 3;
+} */
+
+/* =========================
+   Footer Logo
+========================= */
+
+.footer-logo{
+    width: 180px;
+
+    margin-bottom: 40px;
+}
+
+.footer-logo img{
+    width: 100%;
+}
+
+/* =========================
+   Footer Text
+========================= */
+
+.footer-box p{
+        color: var(--white-text);
+    line-height: 26px;
+    font-size: 16px;
+}
+
+/* =========================
+   Contact
+========================= */
+
+.footer-contact{
+    margin-top: 40px;
+}
+
+.contact-item{
+    display: flex;
+    align-items: center;
+
+    gap: 18px;
+
+    margin-bottom: 30px;
+}
+
+.footer-icon{
+    color: var(--primary-color);
+
+    font-size: 24px;
+
+    margin-top: 5px;
+}
+
+.contact-item span{
+    color: var(--white-text);
+    line-height: 26px;
+    font-size: 16px;
+}
+
+.phone h3{
+    color: var(--white-text);
+    line-height: 26px;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+/* =========================
+   Footer Title
+========================= */
+
+.footer-box h2{
+    font-size: 24px;
+    margin-bottom: 40px;
+    color: var(--white-text);
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+/* =========================
+   Footer Links
+========================= */
+
+.footer-links{
+    display: flex;
+
+    gap: 80px;
+}
+
+.footer-links ul{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 0;
+}
+
+.footer-links ul li a{
+    color: var(--white-text);
+    font-size: 16px;
+    white-space: nowrap;
+}
+
+.footer-links ul li a:hover{
+    color: var(--primary-color);
+}
+
+/* =========================
+   Newsletter
+========================= */
+
+.newsletter-form{
+    display: flex;
+
+    margin-top: 40px;
+}
+
+.newsletter-form input{
+    width: 100%;
+    height: 55px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    background: rgba(255, 255, 255, 0.08);
+    padding: 0 24px;
+    outline: none;
+    color: var(--white-text);
+    font-size: 16px;
+}
+
+.newsletter-form button{
+   border: 1px solid rgba(255, 255, 255, 0.15);
+    background: transparent;
+    color: var(--white-text);
+    font-size: 16px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: 0.4s;
+    padding: 10px 30px;
+}
+
+.newsletter-form button:hover{
+    background: var(--primary-color);
+}
+
+/* =========================
+   Footer Bottom
+========================= */
+
+.footer-bottom{
+    border-top: 1px solid rgba(255,255,255,0.1);
+
+    padding: 35px 60px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-bottom p{
+   color: var(--white-text);
+    font-size: 16px;
+    margin: 0;
+}
+
+/* =========================
+   Social Icons
+========================= */
+
+.social-icons{
+    display: flex;
+
+    gap: 18px;
+}
+
+.social-icons a{
+    width: 35px;
+    height: 35px;
+
+    border: 1px solid rgba(255,255,255,0.2);
+
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: var(--white-text);
+
+    font-size: 14px;
+}
+
+.social-icons a:hover{
+    border-color: var(--primary-color);
+}
+
+.social-icons a:hover svg path{
+    fill: var(--primary-color);
+}

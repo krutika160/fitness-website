@@ -1,0 +1,41 @@
+.features {
+  padding: 80px 5%;
+  background: #f7f7f7;
+}
+
+.features-container {
+     gap: 20px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.feature-card {
+  width: 280px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  cursor: pointer;
+}
+
+.feature-icon {
+  font-size: 70px;
+  color: var(--primary-color);
+  margin-bottom: 0px;
+}
+
+.feature-card h2 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  font-weight: 700;
+  transition: all 0.5s ease;
+}
+
+.feature-card p {
+  color: var(--light-text-color);
+  line-height: 1.5;
+  font-size: 16px;
+}
+
+.feature-card:hover h2{
+    color: var(--primary-color);
+}

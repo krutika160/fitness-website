@@ -1,0 +1,26 @@
+body{
+    --black-text: #000;
+    --white-text: #fff;
+    --primary-color: #F63C25;
+    --light-text-color: #666565;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+p{
+    margin: 0  !important;
+}
+
+a{
+    text-decoration: none !important;
+    color: var(--black-text);
+}
+
+dl, ol, ul{
+    list-style: none;
+margin-bottom: 0 !important;
+}

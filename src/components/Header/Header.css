@@ -1,0 +1,137 @@
+
+
+/* Header */
+
+.header{
+    height: 90px;
+    padding: 10px 40px;
+}
+
+.header-main{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+/* Logo */
+
+.logo{
+    width: 170px;
+}
+
+.logo img{
+    width: 100%;
+    display: block;
+}
+
+/* Navbar */
+
+.nav{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    height: 100%;
+}
+
+.nav > ul{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    height: 100%;
+}
+
+/* Menu Links */
+
+.nav ul li a{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--black-text);
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    transition: 0.4s;
+}
+
+/* Hover */
+
+.nav ul li:hover > a{
+    color: var(--primary-color);
+}
+
+/* Active */
+
+.nav ul li.active > a{
+    color: var(--primary-color);
+}
+
+/* Dropdown Parent */
+
+.dropdown-nav{
+    position: relative;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+/* Submenu */
+
+.submenu{
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 250px;
+    background: var(--white-text);
+    padding: 12px 0;
+    border-left: 2px solid var(--primary-color);
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: 0.4s;
+    z-index: 999;
+}
+
+/* Show Dropdown */
+
+.dropdown-nav:hover .submenu{
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* Submenu Links */
+
+.submenu li a{
+    padding: 12px 20px;
+    font-size: 14px;
+    font-weight: 500;
+    text-transform: capitalize;
+    transition: 0.4s;
+}
+
+.submenu li:hover a{
+    background: var(--white-text);
+    color: var(--primary-color);
+}
+
+/* Right Icons */
+
+.right-icons{
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.right-icons svg{
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.right-icons svg:hover{
+    color: var(--primary-color);
+}
